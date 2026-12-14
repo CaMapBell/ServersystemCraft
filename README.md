@@ -2,6 +2,10 @@
 
 Bản ghi lại toàn bộ chức năng của addon *He Thong Server* (Behavior Pack 3.1.12, Resource Pack 3.0.1), gồm danh sách lệnh, cách dùng từng module và các lưu ý khi vận hành.
 
+# Download:
+Find ServerSystem | @Zaft
+https://overlix.net/app?s=decoration_shop&nav=1&sec=addons
+
 ## 1. Cài đặt & quy ước chung
 
 * Addon gồm 2 gói: **HeThong-B** (Behavior Pack, chứa toàn bộ script) và **HeThong-R** (Resource Pack, chứa giao diện chest/HUD và texture). Cần bật **cả hai** cho cùng một world.
