@@ -3,6 +3,8 @@
 Bản ghi lại toàn bộ chức năng của addon *He Thong Server* (Behavior Pack 3.1.12, Resource Pack 3.0.1), gồm danh sách lệnh, cách dùng từng module và các lưu ý khi vận hành.
 
 # Download:
+https://link-hub.net/11304559/QHxT4KIihQSM
+or
 Find ServerSystem | @Zaft
 https://overlix.net/app?s=decoration_shop&nav=1&sec=addons
 
